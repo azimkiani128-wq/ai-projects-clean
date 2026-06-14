@@ -4,8 +4,7 @@ import datetime
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key=""
-)
+api_key="your-api-key-here")
 
 def ask_ai(system_prompt, user_message):
     response = client.chat.completions.create(
